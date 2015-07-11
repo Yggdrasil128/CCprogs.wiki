@@ -41,7 +41,7 @@ You can build loops by placing oak stairs facing the inside of your loop.
 It's very intuitive. Just look at the example and you will understand how it works.  
   
 Example: Loops  
-![Example for loops](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/42_view.png)
+![Example for loops](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/42l_view.png)
 
 ## Running your Brainfuck program
 
