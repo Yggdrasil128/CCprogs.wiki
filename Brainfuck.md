@@ -19,14 +19,14 @@ Here are all the blocks:
 
 Character | Block | Command
 :-------------: | :-------------: | :-------------:
-+  | Lime wool | Increment the current cell
--  | Red wool | Decrement the current cell
->  | White wool | Increment the cell pointer
-<  | Black wool | Decrement the cell pointer
-[  | Oak stairs* | Start a loop
-]  | Oak stairs* | End a loop
-.  | Torch | Write a character/value to the console
-,  | **Standing** sign | Read a character/value from the console  
+`+`  | Lime wool | Increment the current cell
+`-`  | Red wool | Decrement the current cell
+`>`  | White wool | Increment the cell pointer
+`<`  | Black wool | Decrement the cell pointer
+`[`  | Oak stairs* | Start a loop
+`]`  | Oak stairs* | End a loop
+`.`  | Torch | Write a character/value to the console
+`,`  | **Standing** sign | Read a character/value from the console  
   
 *Scroll down to the loop section for more information about loops  
   
