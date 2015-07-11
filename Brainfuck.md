@@ -25,8 +25,8 @@ Character | Block | Command
 <  | Black wool | Decrement the cell pointer
 [  | Oak stairs* | Start a loop
 ]  | Oak stairs* | End a loop
-.  | Torch | Write a character/value
-,  | **Standing** sign | Read a character/value  
+.  | Torch | Write a character/value to the console
+,  | **Standing** sign | Read a character/value from the console  
   
 *Scroll down to the loop section for more information about loops  
   
