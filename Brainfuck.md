@@ -73,7 +73,7 @@ simply type the character and press enter.
 + If you want to enter a numeric value,  
 type a colon followed by the number and press enter. Example: `:42`  
   
-If an invalid value was entered, you will be warned and it will prompt you again for another input.
+If an invalid value was entered, you will be warned and prompted for another input.
 
 ## Running your Brainfuck program
 
