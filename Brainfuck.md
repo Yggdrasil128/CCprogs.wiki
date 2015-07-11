@@ -1,7 +1,7 @@
 # CC Brainfuck Wiki
 
 CC Brainfuck is a script for ComputerCraft turtles that can run small brainfuck programs.  
-You can download the lastest version at [the GitHub page](https://github.com/Yggdrasil128/CCprogs/tree/master/brainfuck).  
+You can download the latest version at [the GitHub page](https://github.com/Yggdrasil128/CCprogs/tree/master/brainfuck).  
   
 _Note:_ This wiki assumes that you have some experience with the [Brainfuck language](https://en.wikipedia.org/wiki/Brainfuck).
 
