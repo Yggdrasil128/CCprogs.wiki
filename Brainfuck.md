@@ -42,7 +42,9 @@ It's very intuitive. Just look at the example and you will understand how it wor
   
 Example: Loops  
 ![Example for loops](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/42l_view.png)  
-The related Brainfuck code for this loop would be: `[>+++<-]`
+The related Brainfuck code for this loop would be: `[>++++<-]`  
+  
+Of course you can put loops inside other loops, too.
 
 ## Running your Brainfuck program
 
