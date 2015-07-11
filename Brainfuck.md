@@ -61,10 +61,24 @@ _Note:_ Since the interpreter ignores every block he doesn't know (including air
 you have to place an obsidian block at the end of your program to make it stop  
 without needing to terminate the interpreter.
 
+### Input
+
+You can have value input, too. Simply place a sign in your program.  
+The sign **must** be standing. It won't work if it's attached to an adjacent block.  
+It doesn't matter what's written on the sign. You can leave it blank or use it to comment your Brainfuck code.  
+  
+Whenever the turtle moves over a standing sign there will be an input prompt on the console.  
++ If you want to enter a character and save its ASCII value to the cell,  
+simply type the character and press enter.
++ If you want to enter a numeric value,  
+type a colon followed by the number and press enter. Example: `:42`  
+  
+If an invalid value was entered, you will be warned and it will prompt you again for another input.
+
 ## Running your Brainfuck program
 
 Place your turtle on top of the first block of your program.  
 The turtle needs to be facing the direction your program goes.  
   
-Here's an example program that will output the famous "Hello World!":  
+Example: "Hello World!"  
 ![Hello World!](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/helloworld_view.png)
