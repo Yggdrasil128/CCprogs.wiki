@@ -79,6 +79,7 @@ If an invalid value was entered, you will be warned and prompted for another inp
 
 Place your turtle on top of the first block of your program.  
 The turtle needs to be facing the direction your program goes.  
+Then simply run `bf` or whatever name you chose when you downloaded CC Brainfuck.
   
 Example: "Hello World!" program  
 ![Hello World!](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/helloworld_view.png)
