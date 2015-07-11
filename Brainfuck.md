@@ -46,6 +46,21 @@ The related Brainfuck code for this loop would be: `[>++++<-]`
   
 Of course you can put loops inside other loops, too.
 
+### Output
+
+You can use torches to output the value of the current cell to the console.  
+Cell values will be printed as [ASCII-chars](http://www.asciitable.com/) by default, but you can change this in the config.  
+See the configuration chapter for more information.  
+  
+Example: Output asterisk
+![Example for loops](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/42_view.png)  
+`++++++++++[>++++<-]>++.`  
+This program will save 42 to the second cell and output it using a torch.  
+  
+_Note:_ Since the interpreter ignores every block he doesn't know (including air)  
+you have to place an obsidian block at the end of your program to make it stop  
+without needing to terminate the interpreter.
+
 ## Running your Brainfuck program
 
 Place your turtle on top of the first block of your program.  
