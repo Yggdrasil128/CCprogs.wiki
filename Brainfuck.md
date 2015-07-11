@@ -9,7 +9,7 @@ _Note:_ This wiki assumes that you have some experience with the [Brainfuck lang
 
 ## Installing CC Brainfuck on your turtle
 
-Oh, that's easy! Simply go to [the GitHub page](https://github.com/Yggdrasil128/CCprogs/tree/master/brainfuck), copy the pastebin command and run it on your turtle. Done!
+Oh, that's easy! Go to [the GitHub page](https://github.com/Yggdrasil128/CCprogs/tree/master/brainfuck), copy the pastebin command and run it on your turtle. Done!
 
 ## Creating your Brainfuck program
 
