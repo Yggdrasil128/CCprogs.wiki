@@ -3,7 +3,7 @@
 CC Brainfuck is a script for ComputerCraft turtles that can run small brainfuck programs.  
 You can download the lastest version at [the GitHub page](https://github.com/Yggdrasil128/CCprogs/tree/master/brainfuck).  
   
-_Note:_ This wiki assumes that you have some experience with the [Brainfuck langauge](https://en.wikipedia.org/wiki/Brainfuck).
+_Note:_ This wiki assumes that you have some experience with the [Brainfuck language](https://en.wikipedia.org/wiki/Brainfuck).
 
 ![Hello World!](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/helloworld_turtle.png)
 
@@ -37,7 +37,7 @@ To build your program simply blace all the blocks in a row and leave the space d
 
 ### Loops
 
-You can build loops by placing oak stairs facing the inside off your loop.  
+You can build loops by placing oak stairs facing the inside of your loop.  
 It's very intuitive. Just look at the example and you will understand how it works.  
   
 Example: Loops  
