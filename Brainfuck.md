@@ -65,7 +65,7 @@ without needing to terminate the interpreter.
 
 You can have value input, too. Simply place a sign in your program.  
 The sign **must** be standing. It won't work if it's attached to an adjacent block.  
-It doesn't matter what's written on the sign. You can leave it blank or use it to comment your Brainfuck code.  
+What's written on the sign doesn't matter. You can leave it blank or use it to comment your Brainfuck code.  
   
 Whenever the turtle moves over a standing sign there will be an input prompt on the console.  
 + If you want to enter a character and save its ASCII value to the cell,  
