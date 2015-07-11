@@ -34,11 +34,19 @@ Every block that isn't recognized will be skipped.
 To make the interpreter stop at the end of your program place an **obsidian** block.  
   
 To build your program simply blace all the blocks in a row and leave the space directly above it free, so the turtle can move freely.  
+
+### Loops
+
+You can build loops by placing oak stairs facing the inside off your loop.  
+It's very intuitive. Just look at the example and you will understand how it works.  
   
+Example: Loops  
+![Example for loops](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/42_view.png)
+
 ## Running your Brainfuck program
 
 Place your turtle on top of the first block of your program.  
 The turtle needs to be facing the direction your program goes.  
   
-Here's an example:  
+Here's an example program that will output the famous "Hello World!":  
 ![Hello World!](https://raw.githubusercontent.com/Yggdrasil128/CCprogs/master/brainfuck/screenshots/helloworld_view.png)
