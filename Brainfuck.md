@@ -33,7 +33,7 @@ Character | Block | Command
 Every block that isn't recognized will be skipped.  
 To make the interpreter stop at the end of your program place an **obsidian** block.  
   
-To build your program simply blace all the blocks in a row and leave the space directly above it free, so the turtle can move freely.  
+To build your program simply blace all the blocks in a row and leave the space directly above it clear, so the turtle can move freely.  
 
 ### Loops
 
