@@ -58,7 +58,7 @@ Example: Output asterisk
 This program will save 42 to the second cell and output it using a torch.  
   
 _Note:_ Since the interpreter ignores every block it doesn't know (including air)  
-you have to place an obsidian block at the end of your program to make it stop  
+you have to place an obsidian block at the end of your program to stop it  
 without needing to terminate the interpreter.
 
 ### Input
