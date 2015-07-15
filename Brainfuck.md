@@ -57,7 +57,7 @@ Example: Output asterisk
 `++++++++++[>++++<-]>++.`  
 This program will save 42 to the second cell and output it using a torch.  
   
-_Note:_ Since the interpreter ignores every block he doesn't know (including air)  
+_Note:_ Since the interpreter ignores every block it doesn't know (including air)  
 you have to place an obsidian block at the end of your program to make it stop  
 without needing to terminate the interpreter.
 
@@ -138,7 +138,8 @@ Default value is true.
 
 ## Arguments / Helper programs
 
-There are 2 helper program included in CC Brainfuck that will help you when using this software.
+There are 2 helper program included in CC Brainfuck  
+that will help you when using this software.
 
 ### return
 
